@@ -33,7 +33,7 @@ SolSplit streamlines multi‑send operations on Solana by:
 - Deactivating and (optionally) closing the ALT to reclaim rent.
 
 ## Live App
-Visit the live deployment at: https://solsplit.casaislabs.com/
+Visit the live deployment at: https://solsplit.martincasais.com/
 
 ## Features
 - Bulk address import without separators (auto tokenization by non‑base58 characters).
