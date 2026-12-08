@@ -2,7 +2,7 @@
 
 SolSplit is a web app for sending SOL to multiple recipients efficiently and safely, using Address Lookup Tables (ALT) and v0 versioned transactions. It handles large recipient lists by extending ALT and sending transfers in batches to avoid exceeding message size limits and to provide a smooth signing experience.
 
-![SolSplit dashboard: amount, recipients, custom split, send](image/dashboard.png)
+![SolSplit dashboard: amount, recipients, custom split, send](public/image/dashboard.png)
  _SolSplit dashboard: main form with amount, recipients, Equal/Custom split, and send._
 
 ## Table of Contents
